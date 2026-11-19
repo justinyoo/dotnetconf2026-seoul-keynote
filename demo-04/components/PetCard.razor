@@ -1,0 +1,14 @@
+@namespace PetsApp
+
+<h1>.NET Conf 2026 Seoul</h1>
+<ul>
+    @foreach (var pet in Pets)
+    {
+        <li>@pet</li>
+    }
+</ul>
+
+@code {
+    [Parameter]
+    public string[] Pets { get; set; } = [];
+}
